@@ -5,10 +5,10 @@ import Products from './pages/Products'
 import VerifyEmail from './pages/VerifyEmail'
 import ForgotPassword from './pages/ForgotPassword'
 import ResetPassword from './pages/ResetPassword'
-import UsersAdmin from './pages/UserAdmin'
+import UsersAdmin from './pages/UsersAdmin'
 import Categories from './pages/Categories'
 import Brands from './pages/Brands'
-import { useAuth } from './context/useAuth'
+import { useAuth } from '../context/useAuth'
 
 function App() {
   const { isAuthenticated, isAdmin } = useAuth()
