@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-50: #f5f3fe;
+  --color-brand-100: #e9e6fb;
+  --color-brand-200: #d6d0f6;
+  --color-brand-500: #7c6fe8;
+  --color-brand-600: #6a5cd8;
+  --color-brand-700: #5a4cc0;
+  --color-ink: #2a2f45;
+  --color-muted: #7c8197;
+  --color-accent: #f27c7c;
+  --color-page: #efecf8;
+}
